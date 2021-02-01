@@ -14,7 +14,7 @@ This [Yelp](https://www.yelp.com/) clone will allow users to post reviews, pictu
 
 5. (2.14 - 2.15) Reviews - Users will be able to submit reviews, view reviews, edit reviews, delete reviews.
 
-6. (2.16) Google Map API - display where business is on the map.
+6. (2.16) Google Map API - display where business is on the map. Work on CSS.
 
 7. (2.17) Tagging - Users can select if a review is “useful”, “cool”, or “funny”.
 
