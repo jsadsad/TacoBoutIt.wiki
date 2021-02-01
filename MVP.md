@@ -1,8 +1,8 @@
-# Minimum Viable Product
+# MINIMUM VIABLE PRODUCT
 
 This [Yelp](https://www.yelp.com/) clone will allow users to post reviews, pictures, give ratings, and create their business. Each business will have an address and can be searched by name or location.
 
-## TimeLine
+## TIMELINE
 
 1. (2.8) Hosting on [Heroku](https://www.heroku.com/)
 
@@ -19,3 +19,12 @@ This [Yelp](https://www.yelp.com/) clone will allow users to post reviews, pictu
 7. (2.17) Tagging - Users can select if a review is “useful”, “cool”, or “funny”.
 
 8. (2.18) Production README - screenshots of features, and how-to navigate through application information 
+
+## STRETCH GOALS
+
+*  Profile Pages
+*  Adding Friends
+*  Reviewer Status - "Elite"
+*  Reporting Reviews
+***
+> 
