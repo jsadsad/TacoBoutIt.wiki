@@ -42,7 +42,6 @@ updated_at | datetime | not null
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
-owner_id | integer | not null, indexed, foreign key
 name | string | not null, indexed
 category | string | not null
 address | string | not null
@@ -56,6 +55,6 @@ updated_at | datetime | not null
 
 * owner_id references user
 * index on business name
-* has_many categories
+* has_many reviews
 
 
