@@ -12,4 +12,6 @@ Live:
 
 * [Backend Routes](https://github.com/jsadsad/untitled-fps/wiki/Backend-Routes)
 
+* [Frontend Routes](https://github.com/jsadsad/untitled-fps/wiki/Frontend-Routes)
+
 
