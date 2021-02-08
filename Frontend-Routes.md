@@ -17,15 +17,9 @@
 + `/signup`
   + `SessionForm`
 
-+ `/users/:id`
-  + `ProfileComponent`
++ `/business/new`
+  + `BusinessForm`
+
++ `/businesses/:id`
+  + `BusinessComponent`
     + `ReviewsIndex`
-
-+ `/reviews/new`
-  + `ReviewForm`
-
-+ `/reviews/:id`
-  + `ReviewShow`
-
-+ `/reviews/:id/edit`
-  + `ReviewForm`
