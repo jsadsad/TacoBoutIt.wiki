@@ -1,30 +1,27 @@
 ## HTML
 
-`GET/ StaticPagesController#root`
+`GET /StaticPagesController#root`
 
 ***
 
 ## API Endpoints
 
-### Users
+### `users`
 
-* `GET` /api/users - Return user information
-* `POST` /api/users - Sign up
+* `POST /api/users` - Sign up
 
-## Session
+### `session`
 
-* `POST` /api/session - Log in
-* `DELETE` /api/session - Log out
+* `POST /api/session` - Log in
+* `DELETE /api/session` - Log out
 
-## Businesses
+### `businesses`
 
-* `GET` /api/businesses - Returns businesses
-* `GET` /api/businesses/:id - Returns a business info
+* `GET /api/businesses` - Returns businesses
+* `GET /api/businesses/:id` - Returns a business info
 
-## Reviews
+### `reviews`
 
-* `GET` /api/reviews - Returns review filtered by user or business params
-* `GET` /api/reviews/:id - Returns a review
-* `POST` /api/reviews - Creates a review
-* `PATCH` /api/reviews/:id - Update a review
-* `DELETE` /api/reviews/:id - Deletes a review
+* `POST /api/reviews` - Creates a review
+* `PATCH /api/reviews/:id` - Update a review
+* `DELETE /api/reviews/:id` - Deletes a review
