@@ -5,19 +5,21 @@
     users: {
       1: {
         id: 1,
-        first_name: "Jacob",
-        last_name: "Kent",
+        firstName: "Jacob",
+        lastName: "Kent",
         email: "jgomez@gmail.com",
         age: 21,
-        location: "San Francisco"
+        location: "San Francisco",
+        imageUrl: ""
       },
       2: {
         id: 2,
-        first_name: "Chris",
-        last_name: "Adam",
+        firstName: "Chris",
+        lastName: "Adam",
         email: "ca123@yahoo.com",
         age: 25,
-        location: "Portland"
+        location: "Portland",
+        imageUrl: ""
       }
     },
     businesses: {
@@ -30,7 +32,7 @@
         state: "CA",
         zip_code: 94109,
         phone_number: (415) 885-4605,
-        review_ids: [1,2]
+        imageUrl: ""
       },
       2: {
         id: 2,
@@ -41,7 +43,7 @@
         state: "NY",
         zip_code: 10014,
         phone_number: (212) 924-2212,
-        review_ids: [2]
+        imageUrl: ""
       }
     },
     reviews: {
