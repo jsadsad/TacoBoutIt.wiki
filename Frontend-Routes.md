@@ -17,9 +17,6 @@
 + `/signup`
   + `SessionForm`
 
-+ `/business/new`
-  + `BusinessForm`
-
 + `/businesses/:id`
   + `BusinessComponent`
     + `ReviewsIndex`
