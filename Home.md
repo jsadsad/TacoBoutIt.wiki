@@ -1,6 +1,6 @@
 Welcome to the untitled-fps wiki! (Hopefully coming up with a name soon)
 
-Live: [Yelp-Clone](https://github.com/jsadsad/untitled-fps/wiki)
+Live: [Yelp-Clone](https://yelp-clone-fsp.herokuapp.com)
 
 ## Design Documents
 
