@@ -1,1 +1,1 @@
-Made with <3 by J.S.
+Made with ♥ by J.S.
