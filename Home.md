@@ -1,6 +1,6 @@
-Welcome to the untitled-fps wiki! (Hopefully coming up with a name soon)
+Welcome to the TacoBoutIt wiki!
 
-Live: [Yelp-Clone](https://yelp-clone-fsp.herokuapp.com)
+Live: [TacoBoutIt](http://tacobout-it.herokuapp.com/#)
 
 ## Design Documents
 
